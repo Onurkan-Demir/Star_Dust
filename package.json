@@ -1,0 +1,14 @@
+{
+  "name": "stardust-roket",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/preview.mjs",
+    "export:html": "node scripts/export-html.mjs",
+    "test": "npm run build && node --test scripts/site.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
